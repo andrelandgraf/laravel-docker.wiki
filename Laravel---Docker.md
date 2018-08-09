@@ -5,7 +5,7 @@ For more information about Laravel, check out the offical [readme.md](https://gi
 
 For more information about Docker, check out the [offical homepage](https://www.docker.com/). 
 
-##Laravel
+## Laravel
 
 -	Open Source PHP Framework
 -	Aims to make dev process pleasing without sacrificing quality
@@ -53,7 +53,7 @@ For more information about Docker, check out the [offical homepage](https://www.
         -	Email & Config
         -	Cache Handling
 
-##Docker
+## Docker
 
 See [get-started tutorial](https://docs.docker.com/get-started/) on doc.docker.com
 
