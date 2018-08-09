@@ -25,7 +25,7 @@ For more information about Docker, check out the [offical homepage](https://www.
 
 - Uses Eloquent ORM
     - Makes querying & working with DB very easy
-    - We can stilll use raw SQL if needed
+    - Normal SQL queries is still supported but not needed as Eloquent provides everything you might ask for
 ```
     $pizza = new Pizza;
     $pizza ->name = "Salami";
