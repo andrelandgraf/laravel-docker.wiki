@@ -7,25 +7,25 @@ For more information about Docker, check out the [offical homepage](https://www.
 
 ## Laravel
 
--	Open Source PHP Framework
--	Aims to make dev process pleasing without sacrificing quality
--	Uses the MVC (Model View Controller) Design Pattern 
--	Uses PHP Artisan CLI
-        -    Creating database migration files and running migrations
-        -    Create providers, events, jobs, form request, etc.
-        -    Show routes
-        -    Session commands
-        -    Run Tinker
-        -    Create Costum Commands
-        -    Creating controllers and models:
+- Open Source PHP Framework
+- Aims to make dev process pleasing without sacrificing quality
+- Uses the MVC (Model View Controller) Design Pattern 
+- Uses PHP Artisan CLI
+    - Creating database migration files and running migrations
+    - Create providers, events, jobs, form request, etc.
+    - Show routes
+    - Session commands
+    - Run Tinker
+    - Create Costum Commands
+    - Creating controllers and models:
 ```
     Php artisan make:controller PizzaController
     Php artisan make:model Pizza -m
 ```
 
--	Uses Eloquent ORM
-        -    Makes querying & working with DB very easy
-        -    We can stilll use raw SQL if needed
+- Uses Eloquent ORM
+    - Makes querying & working with DB very easy
+    - We can stilll use raw SQL if needed
 ```
     $pizza = new Pizza;
     $pizza ->name = "Salami";
