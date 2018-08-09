@@ -32,7 +32,6 @@ For more information about Docker, check out the [offical homepage](https://www.
     //saves new pizza with name "Salami" to DB
     $pizza->save(); 
 ```
-    a
 -   Uses Blade Template Engine
     -   Simple & Powerful
     -	Control structures (if else, loops, etc)
