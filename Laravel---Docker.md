@@ -19,8 +19,8 @@ For more information about Docker, check out the [offical homepage](https://www.
     - Create Costum Commands
     - Creating controllers and models:
 ```
-    Php artisan make:controller PizzaController
-    Php artisan make:model Pizza -m
+    php artisan make:controller PizzaController
+    php artisan make:model Pizza -m
 ```
 
 - Uses Eloquent ORM
