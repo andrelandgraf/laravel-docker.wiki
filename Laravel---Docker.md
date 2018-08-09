@@ -32,25 +32,25 @@ For more information about Docker, check out the [offical homepage](https://www.
     //saves new pizza with name "Salami" to DB
     $pizza->save(); 
 ```
--   Uses Blade Template Engine
-    -   Simple & Powerful
-    -	Control structures (if else, loops, etc)
-    -	Can also use normal php tags (so you still can write php)
-    -	Template Inheritance: Extend layouts easily
-    -   Create custom components
--	Overall Laravel handles:
-        -   Route Handling
-        -	Security Handler (Cross Site protection etc.)
-        -	Models & DB Migrations
-        -	Views/Templates (Blade Template Engine)
-        -	Authentication
-        -	Sessions
-        -	Compile Assets (SASS, etc.)
-        -	Storage & File Management 
-        -	Error Handling
-        -	Unit Testing
-        -	Email & Config
-        -	Cache Handling
+- Uses Blade Template Engine
+    - Simple & Powerful
+    - Control structures (if else, loops, etc)
+    - Can also use normal php tags (so you still can write php)
+    - Template Inheritance: Extend layouts easily
+    - Create custom components
+- Overall Laravel handles:
+    - Route Handling
+    - Security Handler (Cross Site protection etc.)
+    - Models & DB Migrations
+    - Views/Templates (Blade Template Engine)
+    - Authentication
+    - Sessions
+    - Compile Assets (SASS, etc.)
+    - Storage & File Management 
+    - Error Handling
+    - Unit Testing
+    - Email & Config
+    - Cache Handling
 
 ## Docker
 
