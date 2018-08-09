@@ -109,7 +109,7 @@ CMD ["python", "app.py"]
 
 ```
 
-##Docker Compose
+## Docker Compose
 
 For more information see [Docker.com/compose](https://docs.docker.com/compose/)
 
@@ -140,6 +140,6 @@ volumes:
   logvolume01: {}
 ```
 
-##Laradock
+## Laradock
 
 A github repo and a supportive [community](http://laradock.io) to get going with a pre-configured docker-laravel environment.
